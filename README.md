@@ -66,7 +66,7 @@ CRM/
 ├── frontend/               # Web client interface
 ├── deploy/                 # Production deployment manifests & configs
 ├── docker-compose.yml      # Multi-container orchestration
-└── .env                    # Environment variables
+└── .env.example            # Environment variables template
 ```
 
 ---
@@ -77,7 +77,7 @@ The fastest way to spin up the entire CRM ecosystem with PostgreSQL:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/sunnatila/CRM.git
+git clone https://github.com/SUNNATILLACODER/CRM.git
 cd CRM
 
 # 2. Configure environment
@@ -130,6 +130,7 @@ pytest -v
 ## 👨‍💻 Author
 
 **Sunnatilla Sharipov**
-- GitHub: [@sunnatila](https://github.com/sunnatila)
-- Telegram: [@sunnatillasharipov](https://t.me/sunnatillasharipov)
+- GitHub: [@SUNNATILLACODER](https://github.com/SUNNATILLACODER)
+- Telegram: [@war1pov_developer](https://t.me/war1pov_developer)
+- Portfolio: [sunnatillasharipov.uz](https://sunnatillasharipov.uz)
 - Email: sunnatillasharipov6@gmail.com
